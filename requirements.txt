@@ -1,0 +1,21 @@
+﻿pandas
+numpy
+openpyxl
+pyarrow
+matplotlib
+seaborn
+ipykernel
+nbclient
+holidays
+statsforecast
+mlforecast
+lightgbm
+neuralforecast
+optuna
+# torch con CUDA 12.8 (RTX serie 50): uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch
+# seguimiento de experimentos (seguimiento.py)
+mlflow
+nvidia-ml-py
+psutil
+plotly
